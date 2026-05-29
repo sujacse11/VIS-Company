@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-vis-beige text-vis-text font-['Inter',_sans-serif] antialiased overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .vis-container {
+    @apply max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 w-full;
+  }
+
+  .vis-section {
+    @apply py-20 lg:py-32;
+  }
+
+  .vis-gradient-text {
+    @apply bg-clip-text text-transparent bg-vis-gradient;
+  }
+
+  .vis-gradient-bg {
+    @apply bg-vis-gradient;
+  }
+
+  .vis-btn-primary {
+    @apply px-8 py-3.5 rounded-full text-white font-bold vis-gradient-bg transition-all duration-300 hover:scale-[1.02] active:scale-95 shadow-lg shadow-vis-purple/20 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .vis-btn-secondary {
+    @apply px-8 py-3.5 rounded-full border border-gray-200 text-vis-text font-bold transition-all duration-300 hover:bg-vis-text hover:text-white flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .vis-btn-outline {
+    @apply px-8 py-3.5 rounded-full border-2 border-vis-purple/20 text-vis-purple font-bold transition-all duration-300 hover:bg-vis-purple hover:text-white flex items-center justify-center gap-2;
+  }
+
+  .vis-card {
+    @apply bg-white rounded-[2.5rem] p-8 lg:p-10 shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-50/50 hover:translate-y-[-4px];
+  }
+
+  .vis-heading-hero {
+    @apply text-5xl sm:text-6xl lg:text-8xl font-extrabold text-vis-text leading-[1.05] tracking-tight;
+  }
+
+  .vis-heading-section {
+    @apply text-4xl sm:text-5xl lg:text-7xl font-extrabold text-vis-text leading-[1.1] tracking-tight;
+  }
+
+  .vis-heading-card {
+    @apply text-2xl lg:text-3xl font-bold text-vis-text leading-tight;
+  }
+
+  .vis-body-text {
+    @apply text-vis-muted text-lg lg:text-xl leading-relaxed;
+  }
+
+  .vis-badge {
+    @apply px-4 py-1.5 rounded-lg bg-vis-purple/10 text-vis-purple text-xs font-bold uppercase tracking-wider w-fit;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-vis-beige;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-vis-purple/20 rounded-full hover:bg-vis-purple/40 transition-colors;
+}
